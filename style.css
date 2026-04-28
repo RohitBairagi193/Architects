@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+  font-family: "Google Sans", sans-serif; 
+  font-style: normal;
+  font-variation-settings: "GRAD" 0;
+}
+
+
+.navbar{
+    margin-top: 0;
+    width: 100%;
+    height: 60px;
+    position:fixed;
+    background-color: white;
+    z-index: 1;
+}
+
+
+.nav-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   margin: 20px;
+}
+.nav-menu a{
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+}
+
+.nav-items{
+    display: flex;
+    gap: 30px;
+}
+#home{
+    width: 100%;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+.main_Img{
+    width:1500px;
+    height:800px;
+}
+
+.heading{
+    display: flex;
+    position: absolute;
+    color: white;
+    width: 100%;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+
+}
+.BRtagbox{
+    font-size: 50px;
+    width: 250px;
+    height: 250px;
+    background-color: rgba(0, 0, 0, 0.750);
+}
+
+#projects{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    font-size: 26px;
+}
+.projects{
+    width: 100%;
+    height: auto;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.nameUnderBox{
+    display: flex;
+    flex-direction: column;
+    
+}
+.houseName{
+    position: absolute;
+    color: white;
+    background-color: black;
+    font-weight: 400;
+    font-size: 18px;
+    width: 150px;
+    height: 30px;
+    text-align: center;
+    align-items: center;
+    z-index: 0;
+}
+.nameUnderBox img{
+    width: 364px;
+    height: 242px;
+    
+}
+
+#about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    font-size: 26px;
+}
+
+.about_content{
+    width: 98%;
+    height: auto;
+}
+
+.about_content p{
+    width: 98%;
+    height: auto;
+    margin: 20px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.map{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    font-size: 26px;
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+#footerrigh{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin: 10px;
+}
+#footericons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#footericons img{
+    width: 50px;
+    height: 50px;
+}
+footer p{
+    font-size: 14px;
+    color: white;
+}
+footer{
+    width: 100%;
+    height: 70px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.contact h4{
+    font-size: large;
+}
+.contact p{
+    font-size: 16px;
+    padding-bottom: 20px;
+}
